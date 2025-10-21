@@ -1,0 +1,69 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #0d47a1;
+  margin-bottom: 30px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.tarjeta {
+  width: 90%;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 20px 25px;
+  transition: all 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: scale(1.02);
+}
+
+.tarjeta h2 {
+  margin-top: 0;
+  font-size: 1.4rem;
+  color: #0d47a1;
+  border-bottom: 3px solid #90caf9;
+  padding-bottom: 5px;
+}
+
+.tarjeta p {
+  background: #f5f5f5;
+  border-left: 4px solid #1976d2;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 8px 0;
+  transition: background 0.3s ease;
+}
+
+.tarjeta p:hover {
+  background: #e3f2fd;
+}
+
+.avion { border-top: 5px solid #1e88e5; }
+.cliente { border-top: 5px solid #43a047; }
+.pelota { border-top: 5px solid #fdd835; }
+.persona { border-top: 5px solid #8e24aa; }
+.proveedor { border-top: 5px solid #ef5350; }
